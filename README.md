@@ -138,3 +138,8 @@ src/
 - Check your API key is properly configured
 - Verify your network connection
 - Look at the logs for more details
+
+
+### To Do
+Pair correctly with the browser server
+Make it return custom info
